@@ -1,15 +1,15 @@
-Update 22/02/2026
+## Update 22/02/2026
 
-movimiento del jugador
-Colisiones en el mapa
-Collectables configurados
-inventario casi funcional
+* movimiento del jugador
+* Colisiones en el mapa
+* Collectables configurados
+* inventario casi funcional
 
-// todo 
-Drag y drop de los items del inventario
-Tools y acciones del personaje
-Sprites de los collectables (decidir cuales estarán y cuales no)
-Barra de herramientas
+### // todo 
+* Drag y drop de los items del inventario
+* Tools y acciones del personaje
+* Sprites de los collectables (decidir cuales estarán y cuales no)
+* Barra de herramientas
 
 
 
