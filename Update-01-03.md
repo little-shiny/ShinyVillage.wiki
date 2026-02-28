@@ -1,5 +1,6 @@
 # Nuevas implementaciones
 
+* Cámara que sigue al jugador
 * Función de soltar en el inventario devolviendo a los Collectables al mundo para volver a ser recogidos
 * Adición de un tilemap interactuable para que el jugador pueda preparar la tierra para el cultivo interactuando con la barra espaciadora en el terreno destinado para ello.
 * Separación en dos clases de collectable: collectable(para interacción con herramientas y Item para guardar los datos del item y poder reutilizarlo en el prefab.
