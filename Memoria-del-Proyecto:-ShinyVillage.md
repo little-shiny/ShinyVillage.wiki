@@ -1,11 +1,3 @@
-# Memoria del Proyecto: ShinyVillage
-
-**Asignatura:** Proyecto Intermodular DAM
-**Alumno:** Cristina García Quintero
-**Fecha:** Marzo 2026  
-**Repositorio:** [URL del repositorio GitHub](https://github.com/little-shiny/ShinyVillage)
-
----
 **Español**
 
 ShinyVillage es un videojuego de rol en dos dimensiones desarrollado con Unity y C#. El jugador dirige a un personaje desde una perspectiva cenital, gestiona su inventario, interactúa con el mapa a través de un sistema de tiles y administra múltiples partidas guardadas en una base de datos local SQLite. El proyecto aplica una arquitectura en capas con patrones Singleton y Repository, orientada al aprendizaje del desarrollo de videojuegos en un contexto académico.
